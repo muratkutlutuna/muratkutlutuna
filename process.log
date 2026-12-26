@@ -418481,3 +418481,788 @@
     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
     at async ChatOpenAI.call (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/core/dist/language_models/chat_models.js:477:24)
     at async generateAssessmentWithLangChain (file:///home/runner/work/muratkutlutuna/muratkutlutuna/analyze-repo.js:104:20)
+[2026-12-26T03:54:32.189Z] Fetched 78 repos from GitHub
+[2026-12-26T03:54:32.189Z] Cloning -team_calculater_...
+[2026-12-26T03:54:32.390Z] Cloning advancedjavabatch134135...
+[2026-12-26T03:54:32.585Z] Cloning algorithms...
+[2026-12-26T03:54:32.749Z] Cloning AWS-Certified-Cloud-Practitioner-Notes...
+[2026-12-26T03:54:33.147Z] Cloning AWS-Certified-Solutions-Architect-Associate-SAA-C03-Exam-Dump-With-Solution...
+[2026-12-26T03:54:33.460Z] Cloning AWS-Certified-Solutions-Architect-Associate-SAA-C03-Practice-Tests-Exams-Questions-Answers...
+[2026-12-26T03:54:33.982Z] Cloning AWS-PipeLine...
+[2026-12-26T03:54:34.371Z] Cloning Batch132...
+[2026-12-26T03:54:34.692Z] Cloning batch44Api...
+[2026-12-26T03:54:34.986Z] Cloning Best-README-Template...
+[2026-12-26T03:54:35.146Z] Cloning Book-AI-Study-Tool...
+[2026-12-26T03:54:35.353Z] Cloning bookstore-app...
+[2026-12-26T03:54:35.721Z] Cloning Chess-Table...
+[2026-12-26T03:54:35.930Z] Cloning COHORT12...
+[2026-12-26T03:54:37.024Z] Cloning com.Hotel_Team06...
+[2026-12-26T03:54:37.315Z] Cloning Coursera_CSS3_Week2_Assignment...
+[2026-12-26T03:54:37.664Z] Cloning CSharpProject...
+[2026-12-26T03:54:37.931Z] Cloning designPattern...
+[2026-12-26T03:54:38.278Z] Cloning flask-3-4...
+[2026-12-26T03:54:38.589Z] Cloning flask-helloworld-jinja...
+[2026-12-26T03:54:38.915Z] Cloning flask_email_db...
+[2026-12-26T03:54:39.107Z] Cloning flask_email_db_with_secrets_manager...
+[2026-12-26T03:54:39.493Z] Cloning git-workshop...
+[2026-12-26T03:54:39.645Z] Cloning git-workshop-2...
+[2026-12-26T03:54:39.801Z] Cloning google-play-store-main-page...
+[2026-12-26T03:54:40.115Z] Cloning hibernateLesson...
+[2026-12-26T03:54:40.329Z] Cloning Homework-from-week7...
+[2026-12-26T03:54:40.576Z] Cloning homework-from-week8...
+[2026-12-26T03:54:40.783Z] Cloning homework-from-week9...
+[2026-12-26T03:54:40.993Z] Cloning hrm-smoke-test-suite...
+[2026-12-26T03:54:41.136Z] Cloning IntroToDI...
+[2026-12-26T03:54:41.300Z] Cloning IntroToSpring...
+[2026-12-26T03:54:41.579Z] Cloning JavaCertificationScratchBook...
+[2026-12-26T03:54:41.772Z] Cloning javaCrawling...
+[2026-12-26T03:54:42.056Z] Cloning JavaGameMakingTutorial...
+[2026-12-26T03:54:42.205Z] Cloning Java_Workshop...
+[2026-12-26T03:54:42.449Z] Cloning jenkins-first-webhook-project...
+[2026-12-26T03:54:42.727Z] Cloning jenkins-maven-project...
+[2026-12-26T03:54:42.866Z] Cloning jenkins-project-settings...
+[2026-12-26T03:54:43.070Z] Cloning jenkinsfile-pipeline-project...
+[2026-12-26T03:54:43.292Z] Cloning jsonFileCreation...
+[2026-12-26T03:54:43.543Z] Cloning Kittens-carousel-static-web-s3-cf...
+[2026-12-26T03:54:43.745Z] Cloning kittenscarousel...
+[2026-12-26T03:54:44.141Z] Cloning Lambda...
+[2026-12-26T03:54:44.674Z] Cloning medunnaTeam90...
+[2026-12-26T03:54:44.923Z] Cloning multibranch-demo...
+[2026-12-26T03:54:45.083Z] Cloning muratkutlutuna...
+[2026-12-26T03:54:50.384Z] Cloning MvcPractice1...
+[2026-12-26T03:54:50.658Z] Cloning MyBasicSite...
+[2026-12-26T03:54:50.848Z] Cloning mygithubrepo...
+[2026-12-26T03:54:51.030Z] Cloning my_python_project...
+[2026-12-26T03:54:51.302Z] Cloning nexus-jenkins...
+[2026-12-26T03:54:51.477Z] Cloning petclinic-microservices-with-db...
+[2026-12-26T03:54:52.403Z] Cloning phonebook...
+[2026-12-26T03:54:52.608Z] Cloning Phonebook-Project...
+[2026-12-26T03:54:52.767Z] Cloning python_basics...
+[2026-12-26T03:54:53.373Z] Cloning qrcodegenerator...
+[2026-12-26T03:54:53.584Z] Cloning rockPaperScissorsSpockLizard...
+[2026-12-26T03:54:53.772Z] Cloning Roman-Numerals-Converter...
+[2026-12-26T03:54:53.929Z] Cloning room_booking_system...
+[2026-12-26T03:54:54.114Z] Cloning school_management_system...
+[2026-12-26T03:54:54.287Z] Cloning Selenium...
+[2026-12-26T03:54:55.411Z] Cloning ShopmeEcommerce...
+[2026-12-26T03:54:56.779Z] Cloning Simple-Quiz-App...
+[2026-12-26T03:54:56.937Z] Cloning sketch_py...
+[2026-12-26T03:54:57.205Z] Cloning snake_game_py...
+[2026-12-26T03:54:57.348Z] Cloning spring-jwt...
+[2026-12-26T03:54:57.666Z] Cloning SpringAnnotations...
+[2026-12-26T03:54:58.749Z] Cloning springbootintro...
+[2026-12-26T03:54:58.994Z] Cloning SpringBootPractice...
+[2026-12-26T03:54:59.254Z] Cloning SpringMvc...
+[2026-12-26T03:54:59.452Z] Cloning sql_workspace...
+[2026-12-26T03:54:59.705Z] Cloning SudokuSolver...
+[2026-12-26T03:55:00.162Z] Cloning Swiss-Flag...
+[2026-12-26T03:55:00.365Z] Cloning terraform-aws-docker-instance...
+[2026-12-26T03:55:00.557Z] Cloning tumblr-home-page...
+[2026-12-26T03:55:00.880Z] Cloning Twitter-main-page...
+[2026-12-26T03:55:01.192Z] Cloning ZimitTree-ToscaExercise...
+[2026-12-26T03:55:01.374Z] Analyzing repository at: /tmp/repo--team_calculater_-B1Mm67
+[2026-12-26T03:55:01.380Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.380Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.380Z] Detected framework: Keras
+[2026-12-26T03:55:01.380Z] Detected framework: Theano
+[2026-12-26T03:55:01.380Z] Detected framework: MXNet
+[2026-12-26T03:55:01.380Z] Detected framework: CNTK
+[2026-12-26T03:55:01.380Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.380Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.380Z] Detected framework: Numpy
+[2026-12-26T03:55:01.380Z] Detected framework: Pandas
+[2026-12-26T03:55:01.380Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.380Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.380Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.380Z] Detected framework: Plotly
+[2026-12-26T03:55:01.380Z] Detected framework: Dash
+[2026-12-26T03:55:01.380Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.380Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.380Z] Detected framework: Flask
+[2026-12-26T03:55:01.381Z] Detected framework: Django
+[2026-12-26T03:55:01.381Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.381Z] Detected framework: Tornado
+[2026-12-26T03:55:01.381Z] Detected framework: Bottle
+[2026-12-26T03:55:01.381Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.381Z] Detected framework: Falcon
+[2026-12-26T03:55:01.381Z] Detected framework: Sanic
+[2026-12-26T03:55:01.381Z] Detected framework: Hug
+[2026-12-26T03:55:01.387Z] Commit history: 14 commits, First: Wed May 07 2025 12:36:09 GMT+0000 (Coordinated Universal Time), Last: Wed May 07 2025 12:50:02 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.387Z] Analyzing repository at: /tmp/repo-advancedjavabatch134135-syYfWh
+[2026-12-26T03:55:01.392Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.404Z] Commit history: 10 commits, First: Fri Mar 24 2023 05:50:26 GMT+0000 (Coordinated Universal Time), Last: Wed Oct 25 2023 22:14:45 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.404Z] Analyzing repository at: /tmp/repo-algorithms-Kc653R
+[2026-12-26T03:55:01.418Z] Commit history: 6 commits, First: Tue Jul 09 2024 14:20:47 GMT+0000 (Coordinated Universal Time), Last: Wed Jul 10 2024 08:08:32 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.418Z] Analyzing repository at: /tmp/repo-AWS-Certified-Cloud-Practitioner-Notes-40u4c9
+[2026-12-26T03:55:01.430Z] Detected framework: Ruby on Rails
+[2026-12-26T03:55:01.431Z] Detected framework: Sinatra
+[2026-12-26T03:55:01.432Z] Detected framework: Ansible
+[2026-12-26T03:55:01.432Z] Detected framework: Kubernetes
+[2026-12-26T03:55:01.432Z] Detected framework: Argo CD
+[2026-12-26T03:55:01.432Z] Detected framework: Flux CD
+[2026-12-26T03:55:01.433Z] Detected framework: CloudFormation
+[2026-12-26T03:55:01.433Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.433Z] Detected framework: Veracode
+[2026-12-26T03:55:01.434Z] Detected framework: Artillery
+[2026-12-26T03:55:01.445Z] Commit history: 22 commits, First: Mon Dec 09 2024 02:46:23 GMT+0000 (Coordinated Universal Time), Last: Wed Sep 24 2025 12:35:08 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.446Z] Analyzing repository at: /tmp/repo-AWS-Certified-Solutions-Architect-Associate-SAA-C03-Exam-Dump-With-Solution-nwmoNj
+[2026-12-26T03:55:01.457Z] Commit history: 11 commits, First: Thu Feb 01 2024 06:58:23 GMT+0000 (Coordinated Universal Time), Last: Sun Aug 10 2025 22:25:52 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.457Z] Analyzing repository at: /tmp/repo-AWS-Certified-Solutions-Architect-Associate-SAA-C03-Practice-Tests-Exams-Questions-Answers-lQW4dr
+[2026-12-26T03:55:01.471Z] Commit history: 24 commits, First: Tue Jan 07 2025 12:14:16 GMT+0000 (Coordinated Universal Time), Last: Fri Oct 17 2025 09:27:42 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.471Z] Analyzing repository at: /tmp/repo-AWS-PipeLine-zNcuv6
+[2026-12-26T03:55:01.477Z] Detected framework: React
+[2026-12-26T03:55:01.477Z] Detected framework: Create React App
+[2026-12-26T03:55:01.477Z] Detected framework: Node.js
+[2026-12-26T03:55:01.477Z] Detected framework: NestJS
+[2026-12-26T03:55:01.478Z] Detected framework: AngularJS
+[2026-12-26T03:55:01.478Z] Detected framework: Vue
+[2026-12-26T03:55:01.478Z] Detected framework: Angular
+[2026-12-26T03:55:01.478Z] Detected framework: React Native
+[2026-12-26T03:55:01.478Z] Detected framework: Ionic
+[2026-12-26T03:55:01.479Z] Detected framework: Ansible
+[2026-12-26T03:55:01.479Z] Detected framework: Kubernetes
+[2026-12-26T03:55:01.480Z] Detected framework: Argo CD
+[2026-12-26T03:55:01.480Z] Detected framework: Flux CD
+[2026-12-26T03:55:01.480Z] Detected framework: CloudFormation
+[2026-12-26T03:55:01.480Z] Detected framework: Azure Resource Manager
+[2026-12-26T03:55:01.481Z] Detected framework: TSLint
+[2026-12-26T03:55:01.481Z] Detected framework: Insomnia
+[2026-12-26T03:55:01.481Z] Detected framework: Artillery
+[2026-12-26T03:55:01.481Z] Detected framework: k6
+[2026-12-26T03:55:01.482Z] Detected framework: NW.js
+[2026-12-26T03:55:01.489Z] Commit history: 4 commits, First: Fri Aug 29 2025 08:14:26 GMT+0000 (Coordinated Universal Time), Last: Fri Aug 29 2025 10:14:31 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.489Z] Analyzing repository at: /tmp/repo-Batch132-PFf1it
+[2026-12-26T03:55:01.503Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.506Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.506Z] Detected framework: Veracode
+[2026-12-26T03:55:01.507Z] Detected framework: JUnit
+[2026-12-26T03:55:01.515Z] Commit history: 20 commits, First: Mon Jan 16 2023 20:53:49 GMT+0000 (Coordinated Universal Time), Last: Thu Mar 09 2023 09:30:49 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.515Z] Analyzing repository at: /tmp/repo-batch44Api-efgYU1
+[2026-12-26T03:55:01.530Z] Commit history: 7 commits, First: Wed Mar 09 2022 11:39:53 GMT+0000 (Coordinated Universal Time), Last: Fri Mar 18 2022 15:55:12 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.530Z] Analyzing repository at: /tmp/repo-Best-README-Template-AzOj9G
+[2026-12-26T03:55:01.543Z] Commit history: 22 commits, First: Mon Aug 24 2020 17:53:00 GMT+0000 (Coordinated Universal Time), Last: Thu Feb 17 2022 02:11:54 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.543Z] Analyzing repository at: /tmp/repo-Book-AI-Study-Tool-qWtq1M
+[2026-12-26T03:55:01.548Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.548Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.548Z] Detected framework: Keras
+[2026-12-26T03:55:01.548Z] Detected framework: Theano
+[2026-12-26T03:55:01.548Z] Detected framework: MXNet
+[2026-12-26T03:55:01.548Z] Detected framework: CNTK
+[2026-12-26T03:55:01.548Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.548Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.548Z] Detected framework: Numpy
+[2026-12-26T03:55:01.548Z] Detected framework: Pandas
+[2026-12-26T03:55:01.548Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.548Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.549Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.549Z] Detected framework: Plotly
+[2026-12-26T03:55:01.549Z] Detected framework: Dash
+[2026-12-26T03:55:01.549Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.549Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.549Z] Detected framework: Flask
+[2026-12-26T03:55:01.549Z] Detected framework: Django
+[2026-12-26T03:55:01.549Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.549Z] Detected framework: Tornado
+[2026-12-26T03:55:01.549Z] Detected framework: Bottle
+[2026-12-26T03:55:01.549Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.549Z] Detected framework: Falcon
+[2026-12-26T03:55:01.549Z] Detected framework: Sanic
+[2026-12-26T03:55:01.549Z] Detected framework: Hug
+[2026-12-26T03:55:01.554Z] Commit history: 2 commits, First: Wed Apr 30 2025 14:52:50 GMT+0000 (Coordinated Universal Time), Last: Wed Apr 30 2025 14:58:33 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.554Z] Analyzing repository at: /tmp/repo-bookstore-app-xm5RND
+[2026-12-26T03:55:01.555Z] Detected framework: Ansible
+[2026-12-26T03:55:01.555Z] Detected framework: Terraform
+[2026-12-26T03:55:01.555Z] Detected framework: Kubernetes
+[2026-12-26T03:55:01.555Z] Detected framework: Argo CD
+[2026-12-26T03:55:01.556Z] Detected framework: Flux CD
+[2026-12-26T03:55:01.556Z] Detected framework: CloudFormation
+[2026-12-26T03:55:01.556Z] Detected framework: Google Cloud Deployment Manager
+[2026-12-26T03:55:01.556Z] Detected framework: Artillery
+[2026-12-26T03:55:01.557Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.557Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.557Z] Detected framework: Keras
+[2026-12-26T03:55:01.557Z] Detected framework: Theano
+[2026-12-26T03:55:01.557Z] Detected framework: MXNet
+[2026-12-26T03:55:01.557Z] Detected framework: CNTK
+[2026-12-26T03:55:01.557Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.558Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.558Z] Detected framework: Numpy
+[2026-12-26T03:55:01.558Z] Detected framework: Pandas
+[2026-12-26T03:55:01.558Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.558Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.558Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.558Z] Detected framework: Plotly
+[2026-12-26T03:55:01.558Z] Detected framework: Dash
+[2026-12-26T03:55:01.558Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.558Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.558Z] Detected framework: Flask
+[2026-12-26T03:55:01.558Z] Detected framework: Django
+[2026-12-26T03:55:01.558Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.558Z] Detected framework: Tornado
+[2026-12-26T03:55:01.558Z] Detected framework: Bottle
+[2026-12-26T03:55:01.558Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.558Z] Detected framework: Falcon
+[2026-12-26T03:55:01.558Z] Detected framework: Sanic
+[2026-12-26T03:55:01.558Z] Detected framework: Hug
+[2026-12-26T03:55:01.563Z] Commit history: 4 commits, First: Fri Oct 17 2025 07:55:52 GMT+0000 (Coordinated Universal Time), Last: Fri Oct 17 2025 10:25:15 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.563Z] Analyzing repository at: /tmp/repo-Chess-Table-kvddss
+[2026-12-26T03:55:01.574Z] Commit history: 1 commits, First: Sat May 25 2019 09:34:06 GMT+0000 (Coordinated Universal Time), Last: Sat May 25 2019 09:34:06 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.574Z] Analyzing repository at: /tmp/repo-COHORT12-4U96lS
+[2026-12-26T03:55:01.584Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.584Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.584Z] Detected framework: Keras
+[2026-12-26T03:55:01.584Z] Detected framework: Theano
+[2026-12-26T03:55:01.584Z] Detected framework: MXNet
+[2026-12-26T03:55:01.584Z] Detected framework: CNTK
+[2026-12-26T03:55:01.584Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.584Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.584Z] Detected framework: Numpy
+[2026-12-26T03:55:01.584Z] Detected framework: Pandas
+[2026-12-26T03:55:01.584Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.584Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.584Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.585Z] Detected framework: Plotly
+[2026-12-26T03:55:01.585Z] Detected framework: Dash
+[2026-12-26T03:55:01.585Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.585Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.585Z] Detected framework: Flask
+[2026-12-26T03:55:01.585Z] Detected framework: Django
+[2026-12-26T03:55:01.585Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.585Z] Detected framework: Tornado
+[2026-12-26T03:55:01.585Z] Detected framework: Bottle
+[2026-12-26T03:55:01.585Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.585Z] Detected framework: Falcon
+[2026-12-26T03:55:01.585Z] Detected framework: Sanic
+[2026-12-26T03:55:01.585Z] Detected framework: Hug
+[2026-12-26T03:55:01.591Z] Commit history: 14 commits, First: Tue Mar 04 2025 09:09:17 GMT+0000 (Coordinated Universal Time), Last: Wed May 14 2025 11:52:41 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.591Z] Analyzing repository at: /tmp/repo-com.Hotel_Team06-yVzQtE
+[2026-12-26T03:55:01.596Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.599Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.599Z] Detected framework: Veracode
+[2026-12-26T03:55:01.599Z] Detected framework: JUnit
+[2026-12-26T03:55:01.607Z] Commit history: 47 commits, First: Tue Feb 15 2022 23:18:43 GMT+0000 (Coordinated Universal Time), Last: Tue Feb 22 2022 16:26:37 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.608Z] Analyzing repository at: /tmp/repo-Coursera_CSS3_Week2_Assignment-0vY1Rl
+[2026-12-26T03:55:01.609Z] Detected framework: Backbone.js
+[2026-12-26T03:55:01.619Z] Commit history: 1 commits, First: Sun Jun 02 2019 14:43:27 GMT+0000 (Coordinated Universal Time), Last: Sun Jun 02 2019 14:43:27 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.619Z] Analyzing repository at: /tmp/repo-CSharpProject-qK7xWx
+[2026-12-26T03:55:01.629Z] Commit history: 3 commits, First: Fri Oct 20 2023 10:22:21 GMT+0000 (Coordinated Universal Time), Last: Fri Oct 20 2023 10:24:31 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.630Z] Analyzing repository at: /tmp/repo-designPattern-R5XHCe
+[2026-12-26T03:55:01.643Z] Commit history: 6 commits, First: Fri May 03 2024 19:58:50 GMT+0000 (Coordinated Universal Time), Last: Wed Jul 10 2024 14:36:50 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.643Z] Analyzing repository at: /tmp/repo-flask-3-4-73T40i
+[2026-12-26T03:55:01.653Z] Commit history: 2 commits, First: Wed Jun 25 2025 10:21:07 GMT+0000 (Coordinated Universal Time), Last: Wed Jun 25 2025 10:22:46 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.653Z] Analyzing repository at: /tmp/repo-flask-helloworld-jinja-Pm0gaz
+[2026-12-26T03:55:01.664Z] Commit history: 1 commits, First: Wed Jun 25 2025 07:33:10 GMT+0000 (Coordinated Universal Time), Last: Wed Jun 25 2025 07:33:10 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.664Z] Analyzing repository at: /tmp/repo-flask_email_db-D75WUW
+[2026-12-26T03:55:01.666Z] Detected framework: Helm
+[2026-12-26T03:55:01.667Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.667Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.667Z] Detected framework: Keras
+[2026-12-26T03:55:01.667Z] Detected framework: Theano
+[2026-12-26T03:55:01.667Z] Detected framework: MXNet
+[2026-12-26T03:55:01.667Z] Detected framework: CNTK
+[2026-12-26T03:55:01.667Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.667Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.667Z] Detected framework: Numpy
+[2026-12-26T03:55:01.667Z] Detected framework: Pandas
+[2026-12-26T03:55:01.667Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.667Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.668Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.668Z] Detected framework: Plotly
+[2026-12-26T03:55:01.668Z] Detected framework: Dash
+[2026-12-26T03:55:01.668Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.668Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.668Z] Detected framework: Flask
+[2026-12-26T03:55:01.668Z] Detected framework: Django
+[2026-12-26T03:55:01.668Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.668Z] Detected framework: Tornado
+[2026-12-26T03:55:01.668Z] Detected framework: Bottle
+[2026-12-26T03:55:01.668Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.668Z] Detected framework: Falcon
+[2026-12-26T03:55:01.668Z] Detected framework: Sanic
+[2026-12-26T03:55:01.668Z] Detected framework: Hug
+[2026-12-26T03:55:01.673Z] Commit history: 6 commits, First: Wed Jul 23 2025 08:27:26 GMT+0000 (Coordinated Universal Time), Last: Wed Jul 23 2025 09:40:59 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.673Z] Analyzing repository at: /tmp/repo-flask_email_db_with_secrets_manager-gjGa0q
+[2026-12-26T03:55:01.675Z] Detected framework: Helm
+[2026-12-26T03:55:01.678Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.678Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.678Z] Detected framework: Keras
+[2026-12-26T03:55:01.678Z] Detected framework: Theano
+[2026-12-26T03:55:01.678Z] Detected framework: MXNet
+[2026-12-26T03:55:01.678Z] Detected framework: CNTK
+[2026-12-26T03:55:01.678Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.678Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.678Z] Detected framework: Numpy
+[2026-12-26T03:55:01.678Z] Detected framework: Pandas
+[2026-12-26T03:55:01.678Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.678Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.678Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.678Z] Detected framework: Plotly
+[2026-12-26T03:55:01.678Z] Detected framework: Dash
+[2026-12-26T03:55:01.678Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.678Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.678Z] Detected framework: Flask
+[2026-12-26T03:55:01.678Z] Detected framework: Django
+[2026-12-26T03:55:01.678Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.678Z] Detected framework: Tornado
+[2026-12-26T03:55:01.679Z] Detected framework: Bottle
+[2026-12-26T03:55:01.679Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.679Z] Detected framework: Falcon
+[2026-12-26T03:55:01.679Z] Detected framework: Sanic
+[2026-12-26T03:55:01.679Z] Detected framework: Hug
+[2026-12-26T03:55:01.684Z] Commit history: 1 commits, First: Wed Jul 23 2025 10:23:14 GMT+0000 (Coordinated Universal Time), Last: Wed Jul 23 2025 10:23:14 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.684Z] Analyzing repository at: /tmp/repo-git-workshop-B3CCkI
+[2026-12-26T03:55:01.692Z] Commit history: 2 commits, First: Tue May 13 2025 11:28:06 GMT+0000 (Coordinated Universal Time), Last: Tue May 13 2025 11:33:15 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.692Z] Analyzing repository at: /tmp/repo-git-workshop-2-D1dPPw
+[2026-12-26T03:55:01.700Z] Commit history: 7 commits, First: Tue May 13 2025 11:37:29 GMT+0000 (Coordinated Universal Time), Last: Tue May 13 2025 11:49:13 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.700Z] Analyzing repository at: /tmp/repo-google-play-store-main-page-WOmytF
+[2026-12-26T03:55:01.701Z] Detected framework: Backbone.js
+[2026-12-26T03:55:01.710Z] Commit history: 2 commits, First: Sat Dec 08 2018 11:24:16 GMT+0000 (Coordinated Universal Time), Last: Sat Dec 08 2018 11:29:46 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.710Z] Analyzing repository at: /tmp/repo-hibernateLesson-LXpRDR
+[2026-12-26T03:55:01.714Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.716Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.716Z] Detected framework: Veracode
+[2026-12-26T03:55:01.717Z] Detected framework: JUnit
+[2026-12-26T03:55:01.724Z] Commit history: 8 commits, First: Thu Mar 07 2024 22:25:51 GMT+0000 (Coordinated Universal Time), Last: Thu Mar 14 2024 06:20:59 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.724Z] Analyzing repository at: /tmp/repo-Homework-from-week7-AwrlGf
+[2026-12-26T03:55:01.724Z] Detected framework: Backbone.js
+[2026-12-26T03:55:01.732Z] Commit history: 1 commits, First: Sat May 25 2019 09:37:38 GMT+0000 (Coordinated Universal Time), Last: Sat May 25 2019 09:37:38 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.732Z] Analyzing repository at: /tmp/repo-homework-from-week8-YTx6Yf
+[2026-12-26T03:55:01.744Z] Commit history: 1 commits, First: Sat May 25 2019 09:42:54 GMT+0000 (Coordinated Universal Time), Last: Sat May 25 2019 09:42:54 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.744Z] Analyzing repository at: /tmp/repo-homework-from-week9-uVD0xN
+[2026-12-26T03:55:01.745Z] Detected framework: Backbone.js
+[2026-12-26T03:55:01.754Z] Commit history: 1 commits, First: Sat May 25 2019 09:48:07 GMT+0000 (Coordinated Universal Time), Last: Sat May 25 2019 09:48:07 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.754Z] Analyzing repository at: /tmp/repo-hrm-smoke-test-suite-CyGrpv
+[2026-12-26T03:55:01.755Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.758Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.758Z] Detected framework: Veracode
+[2026-12-26T03:55:01.758Z] Detected framework: JUnit
+[2026-12-26T03:55:01.766Z] Commit history: 2 commits, First: Thu Mar 21 2024 16:16:49 GMT+0000 (Coordinated Universal Time), Last: Thu Mar 21 2024 16:18:08 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.766Z] Analyzing repository at: /tmp/repo-IntroToDI-okucvW
+[2026-12-26T03:55:01.774Z] Commit history: 2 commits, First: Fri Mar 15 2024 22:40:22 GMT+0000 (Coordinated Universal Time), Last: Fri Mar 15 2024 23:49:14 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.774Z] Analyzing repository at: /tmp/repo-IntroToSpring-PI1rTu
+[2026-12-26T03:55:01.775Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.777Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.777Z] Detected framework: Veracode
+[2026-12-26T03:55:01.777Z] Detected framework: JUnit
+[2026-12-26T03:55:01.783Z] Commit history: 3 commits, First: Sat Mar 16 2024 14:15:34 GMT+0000 (Coordinated Universal Time), Last: Sun Mar 24 2024 12:41:03 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.783Z] Analyzing repository at: /tmp/repo-JavaCertificationScratchBook-fv2Qpg
+[2026-12-26T03:55:01.802Z] Commit history: 11 commits, First: Fri Nov 17 2023 14:12:50 GMT+0000 (Coordinated Universal Time), Last: Fri Jan 05 2024 00:02:58 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.802Z] Analyzing repository at: /tmp/repo-javaCrawling-2Dyo1p
+[2026-12-26T03:55:01.803Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.804Z] Detected framework: Android
+[2026-12-26T03:55:01.805Z] Detected framework: Ansible
+[2026-12-26T03:55:01.805Z] Detected framework: Kubernetes
+[2026-12-26T03:55:01.805Z] Detected framework: Docker Compose
+[2026-12-26T03:55:01.805Z] Detected framework: Argo CD
+[2026-12-26T03:55:01.805Z] Detected framework: Flux CD
+[2026-12-26T03:55:01.805Z] Detected framework: CloudFormation
+[2026-12-26T03:55:01.807Z] Detected framework: JUnit
+[2026-12-26T03:55:01.807Z] Detected framework: Artillery
+[2026-12-26T03:55:01.814Z] Commit history: 1 commits, First: Wed May 11 2022 08:11:48 GMT+0000 (Coordinated Universal Time), Last: Wed May 11 2022 08:11:48 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.814Z] Analyzing repository at: /tmp/repo-JavaGameMakingTutorial-ujRn71
+[2026-12-26T03:55:01.826Z] Commit history: 4 commits, First: Sat Jan 01 2022 22:38:56 GMT+0000 (Coordinated Universal Time), Last: Mon Jan 03 2022 11:51:38 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.826Z] Analyzing repository at: /tmp/repo-Java_Workshop-IJsAsd
+[2026-12-26T03:55:01.854Z] Commit history: 22 commits, First: Fri Dec 03 2021 21:29:54 GMT+0000 (Coordinated Universal Time), Last: Wed Jan 19 2022 22:34:10 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.855Z] Analyzing repository at: /tmp/repo-jenkins-first-webhook-project-LpXU0l
+[2026-12-26T03:55:01.856Z] Detected framework: Jenkins
+[2026-12-26T03:55:01.858Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.858Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.858Z] Detected framework: Keras
+[2026-12-26T03:55:01.858Z] Detected framework: Theano
+[2026-12-26T03:55:01.858Z] Detected framework: MXNet
+[2026-12-26T03:55:01.858Z] Detected framework: CNTK
+[2026-12-26T03:55:01.858Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.858Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.858Z] Detected framework: Numpy
+[2026-12-26T03:55:01.858Z] Detected framework: Pandas
+[2026-12-26T03:55:01.858Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.858Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.858Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.858Z] Detected framework: Plotly
+[2026-12-26T03:55:01.858Z] Detected framework: Dash
+[2026-12-26T03:55:01.858Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.858Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.858Z] Detected framework: Flask
+[2026-12-26T03:55:01.858Z] Detected framework: Django
+[2026-12-26T03:55:01.858Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.858Z] Detected framework: Tornado
+[2026-12-26T03:55:01.858Z] Detected framework: Bottle
+[2026-12-26T03:55:01.858Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.858Z] Detected framework: Falcon
+[2026-12-26T03:55:01.858Z] Detected framework: Sanic
+[2026-12-26T03:55:01.858Z] Detected framework: Hug
+[2026-12-26T03:55:01.863Z] Commit history: 6 commits, First: Wed Nov 26 2025 08:29:56 GMT+0000 (Coordinated Universal Time), Last: Wed Nov 26 2025 09:43:09 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.864Z] Analyzing repository at: /tmp/repo-jenkins-maven-project-kiYAO2
+[2026-12-26T03:55:01.864Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.865Z] Detected framework: Jenkins
+[2026-12-26T03:55:01.866Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.866Z] Detected framework: Veracode
+[2026-12-26T03:55:01.866Z] Detected framework: JUnit
+[2026-12-26T03:55:01.872Z] Commit history: 4 commits, First: Wed Nov 26 2025 10:33:16 GMT+0000 (Coordinated Universal Time), Last: Wed Nov 26 2025 10:42:41 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.872Z] Analyzing repository at: /tmp/repo-jenkins-project-settings-jJJ6O3
+[2026-12-26T03:55:01.874Z] Detected framework: Jenkins
+[2026-12-26T03:55:01.882Z] Commit history: 18 commits, First: Sat Sep 17 2022 20:56:16 GMT+0000 (Coordinated Universal Time), Last: Tue Dec 10 2024 10:24:45 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.882Z] Analyzing repository at: /tmp/repo-jenkinsfile-pipeline-project-v3SZrH
+[2026-12-26T03:55:01.883Z] Detected framework: Jenkins
+[2026-12-26T03:55:01.890Z] Commit history: 1 commits, First: Tue Nov 25 2025 10:28:53 GMT+0000 (Coordinated Universal Time), Last: Tue Nov 25 2025 10:28:53 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.890Z] Analyzing repository at: /tmp/repo-jsonFileCreation-8CknFY
+[2026-12-26T03:55:01.892Z] Detected framework: CloudFormation
+[2026-12-26T03:55:01.892Z] Detected framework: Azure Resource Manager
+[2026-12-26T03:55:01.893Z] Detected framework: Insomnia
+[2026-12-26T03:55:01.895Z] Detected framework: Pytorch
+[2026-12-26T03:55:01.895Z] Detected framework: Tensorflow
+[2026-12-26T03:55:01.895Z] Detected framework: Keras
+[2026-12-26T03:55:01.895Z] Detected framework: Theano
+[2026-12-26T03:55:01.895Z] Detected framework: MXNet
+[2026-12-26T03:55:01.895Z] Detected framework: CNTK
+[2026-12-26T03:55:01.895Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:01.895Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:01.895Z] Detected framework: Numpy
+[2026-12-26T03:55:01.895Z] Detected framework: Pandas
+[2026-12-26T03:55:01.895Z] Detected framework: Matplotlib
+[2026-12-26T03:55:01.895Z] Detected framework: Seaborn
+[2026-12-26T03:55:01.895Z] Detected framework: Bokeh
+[2026-12-26T03:55:01.895Z] Detected framework: Plotly
+[2026-12-26T03:55:01.895Z] Detected framework: Dash
+[2026-12-26T03:55:01.895Z] Detected framework: Streamlit
+[2026-12-26T03:55:01.895Z] Detected framework: FastAPI
+[2026-12-26T03:55:01.895Z] Detected framework: Flask
+[2026-12-26T03:55:01.896Z] Detected framework: Django
+[2026-12-26T03:55:01.896Z] Detected framework: Pyramid
+[2026-12-26T03:55:01.896Z] Detected framework: Tornado
+[2026-12-26T03:55:01.896Z] Detected framework: Bottle
+[2026-12-26T03:55:01.896Z] Detected framework: CherryPy
+[2026-12-26T03:55:01.896Z] Detected framework: Falcon
+[2026-12-26T03:55:01.896Z] Detected framework: Sanic
+[2026-12-26T03:55:01.896Z] Detected framework: Hug
+[2026-12-26T03:55:01.901Z] Commit history: 1 commits, First: Tue Jan 03 2023 12:04:42 GMT+0000 (Coordinated Universal Time), Last: Tue Jan 03 2023 12:04:42 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.901Z] Analyzing repository at: /tmp/repo-Kittens-carousel-static-web-s3-cf-tbMBdz
+[2026-12-26T03:55:01.902Z] Detected framework: Ansible
+[2026-12-26T03:55:01.902Z] Detected framework: Kubernetes
+[2026-12-26T03:55:01.903Z] Detected framework: Argo CD
+[2026-12-26T03:55:01.903Z] Detected framework: Flux CD
+[2026-12-26T03:55:01.903Z] Detected framework: CloudFormation
+[2026-12-26T03:55:01.903Z] Detected framework: Google Cloud Deployment Manager
+[2026-12-26T03:55:01.903Z] Detected framework: Artillery
+[2026-12-26T03:55:01.909Z] Commit history: 1 commits, First: Thu Aug 28 2025 07:08:09 GMT+0000 (Coordinated Universal Time), Last: Thu Aug 28 2025 07:08:09 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.909Z] Analyzing repository at: /tmp/repo-kittenscarousel-6Oj31V
+[2026-12-26T03:55:01.917Z] Commit history: 3 commits, First: Thu Jul 10 2025 07:17:04 GMT+0000 (Coordinated Universal Time), Last: Thu Jul 10 2025 09:04:20 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.917Z] Analyzing repository at: /tmp/repo-Lambda-GR8f8s
+[2026-12-26T03:55:01.925Z] Commit history: 8 commits, First: Sat Nov 27 2021 18:15:49 GMT+0000 (Coordinated Universal Time), Last: Thu Dec 30 2021 21:40:10 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.925Z] Analyzing repository at: /tmp/repo-medunnaTeam90-5PQ5U2
+[2026-12-26T03:55:01.931Z] Detected framework: Spring Boot
+[2026-12-26T03:55:01.933Z] Detected framework: Burp Suite
+[2026-12-26T03:55:01.933Z] Detected framework: Veracode
+[2026-12-26T03:55:01.933Z] Detected framework: JUnit
+[2026-12-26T03:55:01.940Z] Commit history: 104 commits, First: Tue Apr 12 2022 14:42:23 GMT+0000 (Coordinated Universal Time), Last: Wed May 04 2022 10:56:38 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.941Z] Analyzing repository at: /tmp/repo-multibranch-demo-sNg7hR
+[2026-12-26T03:55:01.942Z] Detected framework: Jenkins
+[2026-12-26T03:55:01.949Z] Commit history: 12 commits, First: Tue Dec 02 2025 09:38:21 GMT+0000 (Coordinated Universal Time), Last: Tue Dec 02 2025 10:56:59 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:01.949Z] Analyzing repository at: /tmp/repo-muratkutlutuna-e5Iywo
+[2026-12-26T03:55:02.192Z] Detected framework: React
+[2026-12-26T03:55:02.192Z] Detected framework: Create React App
+[2026-12-26T03:55:02.192Z] Detected framework: Node.js
+[2026-12-26T03:55:02.193Z] Detected framework: React Native
+[2026-12-26T03:55:02.194Z] Detected framework: CloudFormation
+[2026-12-26T03:55:02.194Z] Detected framework: Azure Resource Manager
+[2026-12-26T03:55:02.194Z] Detected framework: Insomnia
+[2026-12-26T03:55:02.194Z] Detected framework: k6
+[2026-12-26T03:55:02.195Z] Detected framework: NW.js
+[2026-12-26T03:55:02.201Z] Commit history: 20 commits, First: Sun Dec 06 2026 04:57:40 GMT+0000 (Coordinated Universal Time), Last: Fri Dec 25 2026 03:56:45 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.202Z] Analyzing repository at: /tmp/repo-MvcPractice1-kKPJXE
+[2026-12-26T03:55:02.202Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.205Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.205Z] Detected framework: Veracode
+[2026-12-26T03:55:02.206Z] Detected framework: JUnit
+[2026-12-26T03:55:02.213Z] Commit history: 1 commits, First: Fri Mar 29 2024 07:03:28 GMT+0000 (Coordinated Universal Time), Last: Fri Mar 29 2024 07:03:28 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.213Z] Analyzing repository at: /tmp/repo-MyBasicSite-6sNwpi
+[2026-12-26T03:55:02.224Z] Commit history: 2 commits, First: Sat May 25 2019 09:19:11 GMT+0000 (Coordinated Universal Time), Last: Sat May 25 2019 09:25:44 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.224Z] Analyzing repository at: /tmp/repo-mygithubrepo-V0XQbW
+[2026-12-26T03:55:02.225Z] Detected framework: Ansible
+[2026-12-26T03:55:02.226Z] Detected framework: Kubernetes
+[2026-12-26T03:55:02.226Z] Detected framework: Argo CD
+[2026-12-26T03:55:02.226Z] Detected framework: Flux CD
+[2026-12-26T03:55:02.226Z] Detected framework: CloudFormation
+[2026-12-26T03:55:02.226Z] Detected framework: Google Cloud Deployment Manager
+[2026-12-26T03:55:02.227Z] Detected framework: Artillery
+[2026-12-26T03:55:02.234Z] Commit history: 3 commits, First: Tue Nov 04 2025 10:15:25 GMT+0000 (Coordinated Universal Time), Last: Tue Nov 04 2025 10:24:05 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.234Z] Analyzing repository at: /tmp/repo-my_python_project-jtN3bZ
+[2026-12-26T03:55:02.238Z] Detected framework: Pytorch
+[2026-12-26T03:55:02.238Z] Detected framework: Tensorflow
+[2026-12-26T03:55:02.238Z] Detected framework: Keras
+[2026-12-26T03:55:02.238Z] Detected framework: Theano
+[2026-12-26T03:55:02.238Z] Detected framework: MXNet
+[2026-12-26T03:55:02.238Z] Detected framework: CNTK
+[2026-12-26T03:55:02.238Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:02.239Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:02.239Z] Detected framework: Numpy
+[2026-12-26T03:55:02.239Z] Detected framework: Pandas
+[2026-12-26T03:55:02.239Z] Detected framework: Matplotlib
+[2026-12-26T03:55:02.239Z] Detected framework: Seaborn
+[2026-12-26T03:55:02.239Z] Detected framework: Bokeh
+[2026-12-26T03:55:02.239Z] Detected framework: Plotly
+[2026-12-26T03:55:02.239Z] Detected framework: Dash
+[2026-12-26T03:55:02.239Z] Detected framework: Streamlit
+[2026-12-26T03:55:02.239Z] Detected framework: FastAPI
+[2026-12-26T03:55:02.239Z] Detected framework: Flask
+[2026-12-26T03:55:02.239Z] Detected framework: Django
+[2026-12-26T03:55:02.239Z] Detected framework: Pyramid
+[2026-12-26T03:55:02.239Z] Detected framework: Tornado
+[2026-12-26T03:55:02.239Z] Detected framework: Bottle
+[2026-12-26T03:55:02.239Z] Detected framework: CherryPy
+[2026-12-26T03:55:02.239Z] Detected framework: Falcon
+[2026-12-26T03:55:02.239Z] Detected framework: Sanic
+[2026-12-26T03:55:02.239Z] Detected framework: Hug
+[2026-12-26T03:55:02.244Z] Commit history: 10 commits, First: Thu May 22 2025 15:03:56 GMT+0000 (Coordinated Universal Time), Last: Fri May 23 2025 08:54:56 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.244Z] Analyzing repository at: /tmp/repo-nexus-jenkins-0KdUrs
+[2026-12-26T03:55:02.245Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.246Z] Detected framework: Jenkins
+[2026-12-26T03:55:02.247Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.247Z] Detected framework: Veracode
+[2026-12-26T03:55:02.247Z] Detected framework: JUnit
+[2026-12-26T03:55:02.254Z] Commit history: 2 commits, First: Mon Dec 01 2025 10:37:51 GMT+0000 (Coordinated Universal Time), Last: Mon Dec 01 2025 10:47:59 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.254Z] Analyzing repository at: /tmp/repo-petclinic-microservices-with-db-GY40dk
+[2026-12-26T03:55:02.268Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.270Z] Detected framework: Ansible
+[2026-12-26T03:55:02.270Z] Detected framework: Kubernetes
+[2026-12-26T03:55:02.270Z] Detected framework: Docker Compose
+[2026-12-26T03:55:02.270Z] Detected framework: Travis CI
+[2026-12-26T03:55:02.271Z] Detected framework: Argo CD
+[2026-12-26T03:55:02.271Z] Detected framework: Flux CD
+[2026-12-26T03:55:02.271Z] Detected framework: CloudFormation
+[2026-12-26T03:55:02.271Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.272Z] Detected framework: Veracode
+[2026-12-26T03:55:02.272Z] Detected framework: EditorConfig
+[2026-12-26T03:55:02.272Z] Detected framework: JUnit
+[2026-12-26T03:55:02.272Z] Detected framework: Artillery
+[2026-12-26T03:55:02.280Z] Commit history: 28 commits, First: Tue Dec 16 2025 10:31:18 GMT+0000 (Coordinated Universal Time), Last: Fri Jan 09 2026 09:38:11 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.281Z] Analyzing repository at: /tmp/repo-phonebook-xJaNdO
+[2026-12-26T03:55:02.282Z] Detected framework: Helm
+[2026-12-26T03:55:02.283Z] Detected framework: Pytorch
+[2026-12-26T03:55:02.283Z] Detected framework: Tensorflow
+[2026-12-26T03:55:02.283Z] Detected framework: Keras
+[2026-12-26T03:55:02.284Z] Detected framework: Theano
+[2026-12-26T03:55:02.284Z] Detected framework: MXNet
+[2026-12-26T03:55:02.284Z] Detected framework: CNTK
+[2026-12-26T03:55:02.284Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:02.284Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:02.284Z] Detected framework: Numpy
+[2026-12-26T03:55:02.284Z] Detected framework: Pandas
+[2026-12-26T03:55:02.284Z] Detected framework: Matplotlib
+[2026-12-26T03:55:02.284Z] Detected framework: Seaborn
+[2026-12-26T03:55:02.284Z] Detected framework: Bokeh
+[2026-12-26T03:55:02.284Z] Detected framework: Plotly
+[2026-12-26T03:55:02.284Z] Detected framework: Dash
+[2026-12-26T03:55:02.284Z] Detected framework: Streamlit
+[2026-12-26T03:55:02.284Z] Detected framework: FastAPI
+[2026-12-26T03:55:02.284Z] Detected framework: Flask
+[2026-12-26T03:55:02.284Z] Detected framework: Django
+[2026-12-26T03:55:02.284Z] Detected framework: Pyramid
+[2026-12-26T03:55:02.284Z] Detected framework: Tornado
+[2026-12-26T03:55:02.284Z] Detected framework: Bottle
+[2026-12-26T03:55:02.284Z] Detected framework: CherryPy
+[2026-12-26T03:55:02.284Z] Detected framework: Falcon
+[2026-12-26T03:55:02.284Z] Detected framework: Sanic
+[2026-12-26T03:55:02.284Z] Detected framework: Hug
+[2026-12-26T03:55:02.289Z] Commit history: 2 commits, First: Wed Oct 08 2025 07:13:57 GMT+0000 (Coordinated Universal Time), Last: Wed Oct 08 2025 07:20:08 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.289Z] Analyzing repository at: /tmp/repo-Phonebook-Project-1B5qSh
+[2026-12-26T03:55:02.290Z] Detected framework: Helm
+[2026-12-26T03:55:02.292Z] Detected framework: Pytorch
+[2026-12-26T03:55:02.292Z] Detected framework: Tensorflow
+[2026-12-26T03:55:02.292Z] Detected framework: Keras
+[2026-12-26T03:55:02.292Z] Detected framework: Theano
+[2026-12-26T03:55:02.292Z] Detected framework: MXNet
+[2026-12-26T03:55:02.292Z] Detected framework: CNTK
+[2026-12-26T03:55:02.292Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:02.292Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:02.292Z] Detected framework: Numpy
+[2026-12-26T03:55:02.292Z] Detected framework: Pandas
+[2026-12-26T03:55:02.292Z] Detected framework: Matplotlib
+[2026-12-26T03:55:02.292Z] Detected framework: Seaborn
+[2026-12-26T03:55:02.292Z] Detected framework: Bokeh
+[2026-12-26T03:55:02.292Z] Detected framework: Plotly
+[2026-12-26T03:55:02.292Z] Detected framework: Dash
+[2026-12-26T03:55:02.292Z] Detected framework: Streamlit
+[2026-12-26T03:55:02.292Z] Detected framework: FastAPI
+[2026-12-26T03:55:02.292Z] Detected framework: Flask
+[2026-12-26T03:55:02.292Z] Detected framework: Django
+[2026-12-26T03:55:02.292Z] Detected framework: Pyramid
+[2026-12-26T03:55:02.292Z] Detected framework: Tornado
+[2026-12-26T03:55:02.292Z] Detected framework: Bottle
+[2026-12-26T03:55:02.292Z] Detected framework: CherryPy
+[2026-12-26T03:55:02.292Z] Detected framework: Falcon
+[2026-12-26T03:55:02.292Z] Detected framework: Sanic
+[2026-12-26T03:55:02.292Z] Detected framework: Hug
+[2026-12-26T03:55:02.297Z] Commit history: 1 commits, First: Tue Aug 19 2025 12:08:07 GMT+0000 (Coordinated Universal Time), Last: Tue Aug 19 2025 12:08:07 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.297Z] Analyzing repository at: /tmp/repo-python_basics-7frs6n
+[2026-12-26T03:55:02.309Z] Commit history: 17 commits, First: Mon Jun 06 2022 10:18:44 GMT+0000 (Coordinated Universal Time), Last: Sat Jan 14 2023 21:17:43 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.309Z] Analyzing repository at: /tmp/repo-qrcodegenerator-I5i479
+[2026-12-26T03:55:02.317Z] Commit history: 3 commits, First: Tue Feb 25 2025 13:43:44 GMT+0000 (Coordinated Universal Time), Last: Tue Apr 15 2025 10:35:12 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.317Z] Analyzing repository at: /tmp/repo-rockPaperScissorsSpockLizard-LhQ5AI
+[2026-12-26T03:55:02.325Z] Commit history: 1 commits, First: Tue Apr 19 2022 11:23:02 GMT+0000 (Coordinated Universal Time), Last: Tue Apr 19 2022 11:23:02 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.325Z] Analyzing repository at: /tmp/repo-Roman-Numerals-Converter-nlK29v
+[2026-12-26T03:55:02.327Z] Detected framework: Ansible
+[2026-12-26T03:55:02.327Z] Detected framework: Kubernetes
+[2026-12-26T03:55:02.327Z] Detected framework: Argo CD
+[2026-12-26T03:55:02.327Z] Detected framework: Flux CD
+[2026-12-26T03:55:02.327Z] Detected framework: Helm
+[2026-12-26T03:55:02.327Z] Detected framework: CloudFormation
+[2026-12-26T03:55:02.327Z] Detected framework: Google Cloud Deployment Manager
+[2026-12-26T03:55:02.328Z] Detected framework: Artillery
+[2026-12-26T03:55:02.329Z] Detected framework: Pytorch
+[2026-12-26T03:55:02.329Z] Detected framework: Tensorflow
+[2026-12-26T03:55:02.329Z] Detected framework: Keras
+[2026-12-26T03:55:02.329Z] Detected framework: Theano
+[2026-12-26T03:55:02.329Z] Detected framework: MXNet
+[2026-12-26T03:55:02.329Z] Detected framework: CNTK
+[2026-12-26T03:55:02.329Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:02.329Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:02.329Z] Detected framework: Numpy
+[2026-12-26T03:55:02.329Z] Detected framework: Pandas
+[2026-12-26T03:55:02.329Z] Detected framework: Matplotlib
+[2026-12-26T03:55:02.329Z] Detected framework: Seaborn
+[2026-12-26T03:55:02.329Z] Detected framework: Bokeh
+[2026-12-26T03:55:02.329Z] Detected framework: Plotly
+[2026-12-26T03:55:02.329Z] Detected framework: Dash
+[2026-12-26T03:55:02.329Z] Detected framework: Streamlit
+[2026-12-26T03:55:02.329Z] Detected framework: FastAPI
+[2026-12-26T03:55:02.329Z] Detected framework: Flask
+[2026-12-26T03:55:02.329Z] Detected framework: Django
+[2026-12-26T03:55:02.329Z] Detected framework: Pyramid
+[2026-12-26T03:55:02.329Z] Detected framework: Tornado
+[2026-12-26T03:55:02.329Z] Detected framework: Bottle
+[2026-12-26T03:55:02.329Z] Detected framework: CherryPy
+[2026-12-26T03:55:02.329Z] Detected framework: Falcon
+[2026-12-26T03:55:02.329Z] Detected framework: Sanic
+[2026-12-26T03:55:02.329Z] Detected framework: Hug
+[2026-12-26T03:55:02.334Z] Commit history: 3 commits, First: Thu Jul 17 2025 08:21:16 GMT+0000 (Coordinated Universal Time), Last: Thu Jul 17 2025 08:28:42 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.334Z] Analyzing repository at: /tmp/repo-room_booking_system-eEfIAS
+[2026-12-26T03:55:02.345Z] Commit history: 3 commits, First: Thu Apr 10 2025 14:33:05 GMT+0000 (Coordinated Universal Time), Last: Thu Apr 10 2025 18:24:03 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.345Z] Analyzing repository at: /tmp/repo-school_management_system-PxnbYd
+[2026-12-26T03:55:02.348Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.350Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.350Z] Detected framework: Veracode
+[2026-12-26T03:55:02.350Z] Detected framework: JUnit
+[2026-12-26T03:55:02.357Z] Commit history: 11 commits, First: Mon Aug 28 2023 17:32:43 GMT+0000 (Coordinated Universal Time), Last: Mon Oct 14 2024 12:52:20 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.358Z] Analyzing repository at: /tmp/repo-Selenium-hlqWvl
+[2026-12-26T03:55:02.421Z] Commit history: 20 commits, First: Mon Jan 24 2022 20:52:08 GMT+0000 (Coordinated Universal Time), Last: Tue Feb 15 2022 20:10:07 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.421Z] Analyzing repository at: /tmp/repo-ShopmeEcommerce-TOn8t4
+[2026-12-26T03:55:02.430Z] Commit history: 1 commits, First: Thu Dec 14 2023 08:00:01 GMT+0000 (Coordinated Universal Time), Last: Thu Dec 14 2023 08:00:01 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.430Z] Analyzing repository at: /tmp/repo-Simple-Quiz-App-a7Gy7R
+[2026-12-26T03:55:02.431Z] Detected framework: Backbone.js
+[2026-12-26T03:55:02.440Z] Commit history: 8 commits, First: Thu May 08 2025 12:04:03 GMT+0000 (Coordinated Universal Time), Last: Fri May 09 2025 12:21:44 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.440Z] Analyzing repository at: /tmp/repo-sketch_py-t5UXgx
+[2026-12-26T03:55:02.445Z] Detected framework: Pytorch
+[2026-12-26T03:55:02.445Z] Detected framework: Tensorflow
+[2026-12-26T03:55:02.445Z] Detected framework: Keras
+[2026-12-26T03:55:02.445Z] Detected framework: Theano
+[2026-12-26T03:55:02.445Z] Detected framework: MXNet
+[2026-12-26T03:55:02.445Z] Detected framework: CNTK
+[2026-12-26T03:55:02.445Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:02.445Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:02.445Z] Detected framework: Numpy
+[2026-12-26T03:55:02.445Z] Detected framework: Pandas
+[2026-12-26T03:55:02.445Z] Detected framework: Matplotlib
+[2026-12-26T03:55:02.445Z] Detected framework: Seaborn
+[2026-12-26T03:55:02.445Z] Detected framework: Bokeh
+[2026-12-26T03:55:02.445Z] Detected framework: Plotly
+[2026-12-26T03:55:02.446Z] Detected framework: Dash
+[2026-12-26T03:55:02.446Z] Detected framework: Streamlit
+[2026-12-26T03:55:02.446Z] Detected framework: FastAPI
+[2026-12-26T03:55:02.446Z] Detected framework: Flask
+[2026-12-26T03:55:02.446Z] Detected framework: Django
+[2026-12-26T03:55:02.446Z] Detected framework: Pyramid
+[2026-12-26T03:55:02.446Z] Detected framework: Tornado
+[2026-12-26T03:55:02.446Z] Detected framework: Bottle
+[2026-12-26T03:55:02.446Z] Detected framework: CherryPy
+[2026-12-26T03:55:02.446Z] Detected framework: Falcon
+[2026-12-26T03:55:02.446Z] Detected framework: Sanic
+[2026-12-26T03:55:02.446Z] Detected framework: Hug
+[2026-12-26T03:55:02.451Z] Commit history: 2 commits, First: Thu Feb 27 2025 09:20:59 GMT+0000 (Coordinated Universal Time), Last: Thu Feb 27 2025 09:22:13 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.451Z] Analyzing repository at: /tmp/repo-snake_game_py-Jy8S3x
+[2026-12-26T03:55:02.455Z] Detected framework: Pytorch
+[2026-12-26T03:55:02.456Z] Detected framework: Tensorflow
+[2026-12-26T03:55:02.456Z] Detected framework: Keras
+[2026-12-26T03:55:02.456Z] Detected framework: Theano
+[2026-12-26T03:55:02.456Z] Detected framework: MXNet
+[2026-12-26T03:55:02.456Z] Detected framework: CNTK
+[2026-12-26T03:55:02.456Z] Detected framework: PaddlePaddle
+[2026-12-26T03:55:02.456Z] Detected framework: Scikit-learn
+[2026-12-26T03:55:02.456Z] Detected framework: Numpy
+[2026-12-26T03:55:02.456Z] Detected framework: Pandas
+[2026-12-26T03:55:02.456Z] Detected framework: Matplotlib
+[2026-12-26T03:55:02.456Z] Detected framework: Seaborn
+[2026-12-26T03:55:02.456Z] Detected framework: Bokeh
+[2026-12-26T03:55:02.456Z] Detected framework: Plotly
+[2026-12-26T03:55:02.456Z] Detected framework: Dash
+[2026-12-26T03:55:02.456Z] Detected framework: Streamlit
+[2026-12-26T03:55:02.456Z] Detected framework: FastAPI
+[2026-12-26T03:55:02.456Z] Detected framework: Flask
+[2026-12-26T03:55:02.456Z] Detected framework: Django
+[2026-12-26T03:55:02.456Z] Detected framework: Pyramid
+[2026-12-26T03:55:02.456Z] Detected framework: Tornado
+[2026-12-26T03:55:02.456Z] Detected framework: Bottle
+[2026-12-26T03:55:02.456Z] Detected framework: CherryPy
+[2026-12-26T03:55:02.456Z] Detected framework: Falcon
+[2026-12-26T03:55:02.456Z] Detected framework: Sanic
+[2026-12-26T03:55:02.457Z] Detected framework: Hug
+[2026-12-26T03:55:02.461Z] Commit history: 3 commits, First: Wed Feb 26 2025 13:54:49 GMT+0000 (Coordinated Universal Time), Last: Wed Feb 26 2025 14:07:07 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.461Z] Analyzing repository at: /tmp/repo-spring-jwt-lpnBzy
+[2026-12-26T03:55:02.463Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.466Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.466Z] Detected framework: Veracode
+[2026-12-26T03:55:02.466Z] Detected framework: JUnit
+[2026-12-26T03:55:02.474Z] Commit history: 4 commits, First: Thu Apr 25 2024 09:46:15 GMT+0000 (Coordinated Universal Time), Last: Fri May 03 2024 14:18:41 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.474Z] Analyzing repository at: /tmp/repo-SpringAnnotations-iqHtk2
+[2026-12-26T03:55:02.475Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.477Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.478Z] Detected framework: Veracode
+[2026-12-26T03:55:02.478Z] Detected framework: JUnit
+[2026-12-26T03:55:02.485Z] Commit history: 1 commits, First: Mon Mar 18 2024 12:32:45 GMT+0000 (Coordinated Universal Time), Last: Mon Mar 18 2024 12:32:45 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.485Z] Analyzing repository at: /tmp/repo-springbootintro-Q72s1D
+[2026-12-26T03:55:02.487Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.490Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.490Z] Detected framework: Veracode
+[2026-12-26T03:55:02.490Z] Detected framework: JUnit
+[2026-12-26T03:55:02.497Z] Commit history: 12 commits, First: Sat Mar 30 2024 07:52:00 GMT+0000 (Coordinated Universal Time), Last: Wed Jul 31 2024 09:23:18 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.497Z] Analyzing repository at: /tmp/repo-SpringBootPractice-c1pR3X
+[2026-12-26T03:55:02.498Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.500Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.501Z] Detected framework: Veracode
+[2026-12-26T03:55:02.501Z] Detected framework: JUnit
+[2026-12-26T03:55:02.508Z] Commit history: 2 commits, First: Tue Apr 16 2024 11:02:39 GMT+0000 (Coordinated Universal Time), Last: Fri May 03 2024 19:23:19 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.508Z] Analyzing repository at: /tmp/repo-SpringMvc-QnCkX3
+[2026-12-26T03:55:02.509Z] Detected framework: Spring Boot
+[2026-12-26T03:55:02.511Z] Detected framework: Burp Suite
+[2026-12-26T03:55:02.511Z] Detected framework: Veracode
+[2026-12-26T03:55:02.511Z] Detected framework: JUnit
+[2026-12-26T03:55:02.519Z] Commit history: 3 commits, First: Mon Mar 25 2024 06:11:09 GMT+0000 (Coordinated Universal Time), Last: Fri Mar 29 2024 04:23:29 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.519Z] Analyzing repository at: /tmp/repo-sql_workspace-CSls0D
+[2026-12-26T03:55:02.530Z] Commit history: 3 commits, First: Thu Jan 06 2022 21:21:07 GMT+0000 (Coordinated Universal Time), Last: Thu Jan 13 2022 15:54:35 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.530Z] Analyzing repository at: /tmp/repo-SudokuSolver-EYDzCi
+[2026-12-26T03:55:02.541Z] Commit history: 10 commits, First: Sat Nov 27 2021 18:15:49 GMT+0000 (Coordinated Universal Time), Last: Thu Dec 30 2021 22:37:32 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.541Z] Analyzing repository at: /tmp/repo-Swiss-Flag-qc1gP2
+[2026-12-26T03:55:02.549Z] Commit history: 2 commits, First: Sat May 25 2019 09:31:38 GMT+0000 (Coordinated Universal Time), Last: Sat May 25 2019 09:32:02 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.549Z] Analyzing repository at: /tmp/repo-terraform-aws-docker-instance-RuXBbz
+[2026-12-26T03:55:02.551Z] Detected framework: Terraform
+[2026-12-26T03:55:02.559Z] Commit history: 1 commits, First: Tue Oct 07 2025 08:47:18 GMT+0000 (Coordinated Universal Time), Last: Tue Oct 07 2025 08:47:18 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.559Z] Analyzing repository at: /tmp/repo-tumblr-home-page-wEqMOG
+[2026-12-26T03:55:02.559Z] Detected framework: Backbone.js
+[2026-12-26T03:55:02.567Z] Commit history: 8 commits, First: Mon Dec 10 2018 22:51:57 GMT+0000 (Coordinated Universal Time), Last: Thu Dec 20 2018 10:28:48 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.567Z] Analyzing repository at: /tmp/repo-Twitter-main-page-Mnx0th
+[2026-12-26T03:55:02.568Z] Detected framework: Backbone.js
+[2026-12-26T03:55:02.576Z] Commit history: 2 commits, First: Sat Dec 08 2018 11:11:23 GMT+0000 (Coordinated Universal Time), Last: Sat Dec 08 2018 11:16:30 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.576Z] Analyzing repository at: /tmp/repo-ZimitTree-ToscaExercise-Vfg8GB
+[2026-12-26T03:55:02.585Z] Commit history: 2 commits, First: Wed Oct 25 2023 08:37:41 GMT+0000 (Coordinated Universal Time), Last: Wed Oct 25 2023 08:37:42 GMT+0000 (Coordinated Universal Time)
+[2026-12-26T03:55:02.589Z] ERROR: Error in main:
+[2026-12-26T03:55:02.589Z] ERROR: Error: The OPENAI_API_KEY environment variable is missing or empty; either provide it, or instantiate the OpenAI client with an apiKey option, like new OpenAI({ apiKey: 'My API Key' }).
+    at new OpenAI (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/openai/index.mjs:47:19)
+    at ChatOpenAI._getClientOptions (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/openai/dist/chat_models.js:2395:27)
+    at ChatOpenAI.completionWithRetry (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/openai/dist/chat_models.js:2331:37)
+    at ChatOpenAI._generate (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/openai/dist/chat_models.js:2161:35)
+    at file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/core/dist/language_models/chat_models.js:250:96
+    at Array.map (<anonymous>)
+    at ChatOpenAI._generateUncached (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/core/dist/language_models/chat_models.js:250:67)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async ChatOpenAI.call (file:///home/runner/work/muratkutlutuna/muratkutlutuna/node_modules/@langchain/core/dist/language_models/chat_models.js:477:24)
+    at async generateAssessmentWithLangChain (file:///home/runner/work/muratkutlutuna/muratkutlutuna/analyze-repo.js:104:20)
